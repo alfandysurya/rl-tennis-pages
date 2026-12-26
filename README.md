@@ -4,12 +4,12 @@ Anime tennis that plays right in your browser.
 
 **Play: https://alfandysurya.github.io/rl-tennis-pages/**
 
-[![The film: 72 seconds of play](assets/poster.jpg)](https://alfandysurya.github.io/rl-tennis-pages/#film)
+[![The film: 84 seconds of play](assets/poster.jpg)](https://alfandysurya.github.io/rl-tennis-pages/#film)
 
 ## What is here
 
 - `index.html`, `style.css`: the page
-- `play/`: the built game, version 0.9.0 beta 13
+- `play/`: the built game, version 0.9.0 beta 26
 - `assets/`: logo, pictures and the film, with a narrator (`rl-tennis-voice.mp4`) and without (`rl-tennis-novoice.mp4`)
 
 To look at it on your own computer, run `python3 -m http.server` in this folder and open http://localhost:8000. Opening the file directly does not work, because the game fetches its characters.
@@ -23,6 +23,8 @@ The MIT licence in `LICENSE` covers the code only. Motion, characters, sounds an
 - Legs of the second flat forehand, flat backhand and topspin backhand: Julie Emmerson, Laurie Needham, Sean Williams and Steffi Colyer (2026), [Markerless Motion Capture Data of Tennis Players Derived with Varying System Specifications](https://doi.org/10.6084/m9.figshare.32085123), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), adapted.
 - Running and footwork: [ACCAD Open Motion Project](https://accad.osu.edu/research/motion-lab/mocap-system-and-data), The Ohio State University, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), adapted.
 - Some runs, the get-up and the dive roll: the data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+- Kaito's power serve, the wait and hop before a return, and the jumping backhand: modelled on slow-motion clips of real players.
+- Textures of the houses, cliffs and hills: [Poly Haven](https://polyhaven.com), by Amal Kumar, Rob Tuytel and Dimitrios Savva, all CC0.
 - Character models: VRoid sample models (CC0), with new clothes.
 - Music: "Determination" by HydroGene, "Pure Raceway" and "Racing Game Title" by MintoDog, all CC0. Sounds: all CC0.
 - Narrator in the film: a computer voice, [Kokoro](https://github.com/hexgrad/kokoro) (Apache 2.0).
