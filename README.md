@@ -9,7 +9,7 @@ Anime tennis that plays right in your browser.
 ## What is here
 
 - `index.html`, `style.css`: the page
-- `play/`: the built game, version 0.9.0 beta 32
+- `play/`: the built game, version 0.9.0 beta 33
 - `assets/`: logo, pictures and the film, with a narrator (`rl-tennis-voice.mp4`) and without (`rl-tennis-novoice.mp4`)
 
 To look at it on your own computer, run `python3 -m http.server` in this folder and open http://localhost:8000. Opening the file directly does not work, because the game fetches its characters.
