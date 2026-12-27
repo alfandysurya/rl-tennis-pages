@@ -9,7 +9,7 @@ Anime tennis that plays right in your browser.
 ## What is here
 
 - `index.html`, `style.css`: the page
-- `play/`: the built game, version 0.9.0 beta 34
+- `play/`: the built game, version 0.9.0 beta 39
 - `assets/`: logo, pictures and the film, with a narrator (`rl-tennis-voice.mp4`) and without (`rl-tennis-novoice.mp4`)
 
 To look at it on your own computer, run `python3 -m http.server` in this folder and open http://localhost:8000. Opening the file directly does not work, because the game fetches its characters.
@@ -26,6 +26,6 @@ The MIT licence in `LICENSE` covers the code only. Motion, characters, sounds an
 - Kaito's power serve, the wait and hop before a return, and the jumping backhand: modelled on slow-motion clips of real players.
 - Textures of the houses, cliffs and hills: [Poly Haven](https://polyhaven.com), by Amal Kumar, Rob Tuytel and Dimitrios Savva, all CC0.
 - Character models: VRoid sample models (CC0), with new clothes.
-- Music: "Determination" by HydroGene, "Pure Raceway" and "Racing Game Title" by MintoDog, all CC0. Sounds: all CC0.
+- Music: "Determination" by HydroGene, "Funky Menu Loop" by iamoneabe, "Pure Raceway" and "Racing Game Title" by MintoDog, all CC0. Voice of the character selection: Kenney, CC0. Sounds: all CC0.
 - Narrator in the film: a computer voice, [Kokoro](https://github.com/hexgrad/kokoro) (Apache 2.0).
 - Three.js and @pixiv/three-vrm (MIT). Letters: Dela Gothic One and Zen Kaku Gothic New (SIL Open Font License).
