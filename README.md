@@ -16,7 +16,7 @@ To look at it on your own computer, run `python3 -m http.server` in this folder 
 
 ## Credits and licences
 
-The MIT licence in `LICENSE` covers the code only. Motion, characters, sounds and music keep the licences named here.
+The game's code is source available under the [PolyForm Perimeter License 1.0.0](https://polyformproject.org/licenses/perimeter/1.0.0), see `LICENSE`: you may play, fork and change it, but not offer a product that competes with it, even a free one. The name RL Tennis, the logo and the characters are Alfandy Surya's, all rights reserved. Material from others keeps the licence named here.
 
 - Strokes, volleys and serve: [Tennis-MoCap](https://github.com/jdpulgarin/Tennis-MoCap), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Pulgarin-Giraldo J.D. et al., "A Similarity Indicator for Differentiating Kinematic Performance Between Qualified Tennis Players", LNCS 10125, pp. 309-317, 2017, https://doi.org/10.1007/978-3-319-52277-7_38. Clips were trimmed, retargeted and resampled; the adapted motion keeps the same licence.
 - Second serve motion: Gustav Durlind, Uriel Martinez-Hernandez and Tareq Assaf (2025), [University of Bath Research Data Archive](https://doi.org/10.15125/BATH-01454), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), adapted.
