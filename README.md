@@ -4,13 +4,13 @@ Anime tennis that plays right in your browser.
 
 **Play: https://alfandysurya.github.io/rl-tennis-pages/**
 
-[![The film: 83 seconds of play](assets/poster.jpg)](https://alfandysurya.github.io/rl-tennis-pages/#film)
+[![The film: a minute of play](assets/poster.jpg)](https://alfandysurya.github.io/rl-tennis-pages/#film)
 
 ## What is here
 
 - `index.html`, `style.css`: the page
-- `play/`: the built game, version 0.9.0 beta 39
-- `assets/`: logo, pictures and the film, with a narrator (`rl-tennis-voice.mp4`) and without (`rl-tennis-novoice.mp4`)
+- `play/`: the built game, version 0.9.0 beta 40
+- `assets/`: logo, pictures and the film (`rl-tennis-film.mp4`)
 
 To look at it on your own computer, run `python3 -m http.server` in this folder and open http://localhost:8000. Opening the file directly does not work, because the game fetches its characters.
 
@@ -25,7 +25,6 @@ The MIT licence in `LICENSE` covers the code only. Motion, characters, sounds an
 - Some runs, the get-up and the dive roll: the data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
 - Kaito's power serve, the wait and hop before a return, and the jumping backhand: modelled on slow-motion clips of real players.
 - Textures of the houses, cliffs and hills: [Poly Haven](https://polyhaven.com), by Amal Kumar, Rob Tuytel and Dimitrios Savva, all CC0.
-- Character models: VRoid sample models (CC0), with new clothes.
+- Characters: made for this game from code, with the method of [anime-pilot](https://github.com/andrewtdiz/anime-pilot) by Andrew DiZenzo (MIT). Some spectators come from VRoid sample models (CC0).
 - Music: "Determination" by HydroGene, "Funky Menu Loop" by iamoneabe, "Pure Raceway" and "Racing Game Title" by MintoDog, all CC0. Voice of the character selection: Kenney, CC0. Sounds: all CC0.
-- Narrator in the film: a computer voice, [Kokoro](https://github.com/hexgrad/kokoro) (Apache 2.0).
 - Three.js and @pixiv/three-vrm (MIT). Letters: Dela Gothic One and Zen Kaku Gothic New (SIL Open Font License).

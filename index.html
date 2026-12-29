@@ -26,8 +26,7 @@
 <main>
 <section class="cinema" id="film">
   <h2>See it move</h2>
-  <div class="pick" role="group" aria-label="Sound of the film"><button type="button" aria-pressed="true" data-v="voice">With narrator</button><button type="button" aria-pressed="false" data-v="novoice">Without voice</button></div>
-  <video id="v" controls playsinline preload="none" poster="assets/poster.jpg" src="assets/rl-tennis-voice.mp4"></video>
+  <video id="v" controls playsinline preload="none" poster="assets/poster.jpg" src="assets/rl-tennis-film.mp4"></video>
 </section>
 
 <section class="swipes">
@@ -47,10 +46,11 @@
 <section class="cast" aria-labelledby="castH">
   <h2 id="castH">Pick your player</h2>
   <div>
-    <figure><img src="assets/kaito.jpg" alt="Kaito, blond, in an orange and navy shirt, pushes his racket towards you" loading="lazy"><figcaption><small lang="ja">カイト</small>Kaito<span>Thunder: a very hard shot</span></figcaption></figure>
-    <figure><img src="assets/mika.jpg" alt="Mika, with a white visor and a white and green outfit, holds out a ball" loading="lazy"><figcaption><small lang="ja">ミカ</small>Mika<span>Rewind: play a lost ball again</span></figcaption></figure>
-    <figure><img src="assets/ren.jpg" alt="Ren, in a red and black outfit, touches the brim of his black cap" loading="lazy"><figcaption><small lang="ja">レン</small>Ren<span>Dead Calm: time slows down</span></figcaption></figure>
+    <figure><img src="assets/kaito.jpg" alt="Kaito, blond with a navy headband, in an orange and navy sleeveless shirt, pushes his racket towards you" loading="lazy"><figcaption><small lang="ja">カイト</small>Kaito<span>Thunder: a very hard shot</span></figcaption></figure>
+    <figure><img src="assets/mika.jpg" alt="Mika, blond with a ponytail and a mint visor, in white and green, holds out a ball" loading="lazy"><figcaption><small lang="ja">ミカ</small>Mika<span>Rewind: play a lost ball again</span></figcaption></figure>
+    <figure><img src="assets/ren.jpg" alt="Ren, with silver hair, in red and black, touches the brim of his black cap" loading="lazy"><figcaption><small lang="ja">レン</small>Ren<span>Dead Calm: time slows down</span></figcaption></figure>
     <figure><img src="assets/sumire.jpg" alt="Sumire, with short black hair and a purple outfit, sits on a bench with her racket" loading="lazy"><figcaption><small lang="ja">スミレ</small>Sumire<span>Blink: vanish and appear at the ball</span></figcaption></figure>
+    <figure><img src="assets/sumire-night-run.jpg" alt="Sumire in her second outfit: magenta top and shorts, one black arm sleeve" loading="lazy"><figcaption><small lang="ja">衣装</small>Night run<span>Sumire’s second outfit</span></figcaption></figure>
   </div>
 </section>
 
@@ -84,7 +84,7 @@
 </main>
 
 <footer>
-  <p><b>This is a beta (0.9.0 beta 39).</b> Expect a rough edge here and there. If it stutters, choose a lower graphics level in Settings.</p>
+  <p><b>This is a beta (0.9.0 beta 40).</b> Expect a rough edge here and there. If it stutters, choose a lower graphics level in Settings.</p>
   <h2>Credits and licences</h2>
   <ul>
     <li>Strokes, volleys and serve: <a href="https://github.com/jdpulgarin/Tennis-MoCap">Tennis-MoCap</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Pulgarin-Giraldo J.D. et al., “A Similarity Indicator for Differentiating Kinematic Performance Between Qualified Tennis Players”, LNCS 10125, pp. 309-317, 2017, <a href="https://doi.org/10.1007/978-3-319-52277-7_38">doi.org/10.1007/978-3-319-52277-7_38</a>. The clips were trimmed, retargeted and resampled; the adapted motion keeps the same licence.</li>
@@ -94,22 +94,14 @@
     <li>Some runs, the get-up and the dive roll: the data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.</li>
     <li>Kaito’s power serve, the wait and hop before a return, and the jumping backhand: modelled on slow-motion clips of real players.</li>
     <li>Textures of the houses, cliffs and hills: <a href="https://polyhaven.com">Poly Haven</a>, by Amal Kumar, Rob Tuytel and Dimitrios Savva, all CC0.</li>
-    <li>Character models: VRoid sample models (CC0), with new clothes.</li>
+    <li>Characters: made for this game from code, with the method of <a href="https://github.com/andrewtdiz/anime-pilot">anime-pilot</a> by Andrew DiZenzo (MIT). Some spectators come from VRoid sample models (CC0).</li>
     <li>Music: “Determination” by HydroGene, “Funky Menu Loop” by iamoneabe, “Pure Raceway” and “Racing Game Title” by MintoDog, all CC0. Voice of the character selection: Kenney, CC0. Sounds: all CC0.</li>
-    <li>Narrator in the film: a computer voice, <a href="https://github.com/hexgrad/kokoro">Kokoro</a> (Apache 2.0).</li>
     <li>Made with Three.js and @pixiv/three-vrm (MIT). Letters: Dela Gothic One and Zen Kaku Gothic New (SIL Open Font License).</li>
   </ul>
   <p>The MIT licence in this repository covers the code only. Motion, characters, sounds and music keep the licences named here.</p>
 </footer>
 <script>
 const v = document.getElementById('v'), film = document.querySelector('.film');
-for (const b of document.querySelectorAll('.pick button')) b.onclick = () => {
-  const at = v.currentTime, on = !v.paused;
-  for (const o of document.querySelectorAll('.pick button')) o.setAttribute('aria-pressed', o === b);
-  v.src = 'assets/rl-tennis-' + b.dataset.v + '.mp4';
-  if (at > 0) v.addEventListener('loadedmetadata', () => { v.currentTime = at; if (on) v.play(); }, { once: true });
-  if (at > 0) v.load();
-};
 v.addEventListener('play', () => film.pause());
 if (matchMedia('(prefers-reduced-motion: reduce)').matches) { film.autoplay = false; film.pause(); }
 </script>
