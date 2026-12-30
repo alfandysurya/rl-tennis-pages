@@ -9,7 +9,7 @@ Anime tennis that plays right in your browser.
 ## What is here
 
 - `index.html`, `style.css`: the page
-- `play/`: the built game, version 0.9.0 beta 68
+- `play/`: the built game, version 0.9.0 beta 81
 - `assets/`: logo, pictures and the film (`rl-tennis-film.mp4`)
 
 To look at it on your own computer, run `python3 -m http.server` in this folder and open http://localhost:8000. Opening the file directly does not work, because the game fetches its characters.
@@ -27,6 +27,6 @@ The game's code is source available under the [PolyForm Perimeter License 1.0.0]
 - Textures of the houses, cliffs and hills: [Poly Haven](https://polyhaven.com), by Amal Kumar, Rob Tuytel and Dimitrios Savva, all CC0.
 - Look of the skies, trees, grass and brush strokes: method, parts of the shaders, and the cloud and leaf pictures from [anime-meadow](https://github.com/andrewtdiz/anime-meadow), MIT, Copyright (c) 2026 Andrew DiZenzo. Full text in `anime-meadow.txt`.
 - Voice in the film and on the page where you choose a character: made by a computer with [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), Apache 2.0.
-- Characters: made for this game from code, with the method of [anime-pilot](https://github.com/andrewtdiz/anime-pilot) by Andrew DiZenzo (MIT). Some spectators come from VRoid sample models (CC0).
+- Characters: made for this game from code, with the method of [anime-pilot](https://github.com/andrewtdiz/anime-pilot) by Andrew DiZenzo (MIT, full text in `anime-pilot.txt`). Some spectators come from VRoid sample models (CC0).
 - Music: "Determination" by HydroGene, "Funky Menu Loop" by iamoneabe, "Pure Raceway" and "Racing Game Title" by MintoDog, all CC0. Letters of the video walls: [MatrixType](https://github.com/ggbotnet/fonts-cc0) by GGBotNet, CC0. Sounds: all CC0, among them steps and drums by Kenney.
 - Three.js and @pixiv/three-vrm (MIT). Letters: Dela Gothic One and Zen Kaku Gothic New (SIL Open Font License).
